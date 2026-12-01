@@ -166,7 +166,7 @@ function resumenSolicitud(datos) {
     partes.push('Quiere colaborar');
   }
   var total = Number(datos.totalEstimado) || 0;
-  return partes.join('\n') + (total > 0 ? '\nTotal estimado: ' + total + ' € (precios provisionales)' : '');
+  return partes.join('\n') + (total > 0 ? '\nTotal estimado: ' + total + ' €' : '');
 }
 
 function salida(obj) {
