@@ -74,7 +74,7 @@ try { if (cfg.pedidosEndpoint) { fetch(cfg.pedidosEndpoint + '?v=1' + (/[?&]o=qr
       return;
     }
     var t = total(ls);
-    detalleEl.textContent = partes.join(' · ') + (t > 0 ? ' — Total estimado: ' + t + ' € (precios provisionales)' : '');
+    detalleEl.textContent = partes.join(' · ') + (t > 0 ? ' — Total estimado: ' + t + ' €' : '');
   }
 
   var tipoFamEl = document.getElementById('familia-tipo');
@@ -110,45 +110,4 @@ try { if (cfg.pedidosEndpoint) { fetch(cfg.pedidosEndpoint + '?v=1' + (/[?&]o=qr
     }, estado, form, 'Hemos procesado tu reserva. ¡Gracias!');
   });
 
-  /* Inscripción al torneo de pádel: formulario independiente del de productos.
-     Usa el mismo receptor y el mismo formato de envío. */
-  var formPadel = document.getElementById('form-padel');
-  if (formPadel) {
-    var modalidadEl = document.getElementById('padel-modalidad');
-    var estadoPadel = document.getElementById('padel-estado');
-    function actualizarPadel() {
-      document.getElementById('padel-pareja').hidden = modalidadEl.value !== 'pareja';
-    }
-    formPadel.addEventListener('input', actualizarPadel);
-    actualizarPadel();
-
-    formPadel.addEventListener('submit', function (ev) {
-      ev.preventDefault();
-      var pareja = modalidadEl.value === 'pareja';
-      var nivel = document.getElementById('padel-nivel').value;
-      var parejaNivel = document.getElementById('padel-pareja-nivel').value;
-      var parejaNombre = document.getElementById('padel-pareja-nombre').value.trim();
-      var nombre = document.getElementById('padel-nombre').value.trim();
-      var email = document.getElementById('padel-email').value.trim();
-      if (!nivel || (pareja && !parejaNivel)) { estadoPadel.textContent = 'Indica el nivel de juego de cada persona inscrita.'; estadoPadel.className = 'estado error'; return; }
-      if (pareja && !parejaNombre) { estadoPadel.textContent = 'Indica el nombre de tu pareja de juego.'; estadoPadel.className = 'estado error'; return; }
-      if (!document.getElementById('padel-edad').checked) { estadoPadel.textContent = 'Confirma que todas las personas inscritas tienen al menos 12 años.'; estadoPadel.className = 'estado error'; return; }
-      if (!nombre || !email) { estadoPadel.textContent = 'Faltan el nombre de la persona que se inscribe o el correo.'; estadoPadel.className = 'estado error'; return; }
-      if (!document.getElementById('padel-privacidad-ok').checked) { estadoPadel.textContent = 'Marca la casilla para que podamos escribirte.'; estadoPadel.className = 'estado error'; return; }
-      enviar({
-        tipo: 'apoyo',
-        lineas: [{ producto: 'Inscripción torneo de pádel', detalle: pareja ? 'Por parejas' : 'Individual', precio: 20, cantidad: pareja ? 2 : 1 }],
-        donativo: false,
-        totalEstimado: pareja ? 40 : 20,
-        nombre: nombre,
-        email: email,
-        telefono: document.getElementById('padel-telefono').value.trim(),
-        comentario: 'Pádel: ' + (pareja ? 'por parejas' : 'individual') +
-          (nivel ? '; nivel: ' + nivel : '') +
-          (pareja ? '; pareja: ' + parejaNombre + (parejaNivel ? '; nivel pareja: ' + parejaNivel : '') : '') +
-          '; edad mínima 12 años confirmada',
-        empresa: document.getElementById('padel-empresa') ? document.getElementById('padel-empresa').value : ''
-      }, estadoPadel, formPadel, 'Hemos recibido tu inscripción. La plaza se confirma con el pago presencial (20 € por persona), a la entrada o a la salida del colegio. ¡Gracias!', 'Gracias por tu inscripción. Entras en lista de espera. Si alguien cancela, te avisaremos si finalmente puedes jugar.');
-    });
-  }
 })();
