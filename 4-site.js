@@ -49,7 +49,7 @@ try { if (cfg.pedidosEndpoint) { fetch(cfg.pedidosEndpoint + '?v=1' + (/[?&]o=qr
         if (PAUSADOS.indexOf(producto) >= 0) { input.disabled = true; input.value = 0; return; }
         var n = parseInt(input.value, 10) || 0;
         if (n > 0) out.push({
-          producto: producto,
+          producto: input.getAttribute('data-nombre') || producto,
           detalle: input.getAttribute('data-detalle') || '',
           precio: parseFloat(input.getAttribute('data-precio')) || 0,
           cantidad: n
