@@ -7,7 +7,7 @@
 <meta name="description" content="Web de la Asamblea Tomás Bretón: maestras y maestros del colegio. Reserva camisetas, sudaderas, chapas, mochilas y botellas, papeletas del sorteo de una cesta o haz un donativo.">
 <link rel="stylesheet" href="assets/style.css">
 <style>.productos .producto img{height:200px;object-fit:contain;background:#fff}.top .logo{display:block;width:84px;height:84px;border-radius:50%;margin:0 auto .55rem} .campo select{display:block;width:100%;margin-top:.2rem;padding:.55rem;border:1px solid var(--borde);border-radius:.5rem;font:inherit;background:white;color:var(--tinta);min-height:44px}[hidden]{display:none!important}.hero-acciones{display:grid!important;grid-template-columns:1fr 1fr;gap:.6rem;max-width:34rem;margin:0 auto}.hero-acciones .boton{display:flex;align-items:center;justify-content:center;text-align:center;padding:.7rem .8rem;font-size:.95rem;border-radius:1rem;min-height:3.4rem}.tallas label.agotada{opacity:.9}.aviso-stock{font-size:.85rem;line-height:1.3;color:var(--gris);margin:.4rem 0}.tallas .nota-agotada{font-size:.7rem;line-height:1.15;color:var(--gris);text-align:center;max-width:4.8rem}.aviso-pausa{background:#fff3cd;border:2px solid #e0a800;border-radius:.8rem;padding:.8rem 1rem;margin:.8rem 0;color:#4a3b00;line-height:1.35}.pedir.pausado{opacity:.5;pointer-events:none}.infantil-pausado{opacity:.5;pointer-events:none}.lanz .lanz-titulo{font-size:2rem;margin:0 0 .6rem;line-height:1.1}</style>
-<style>.lanz{max-width:34rem;margin:1rem auto;text-align:center;padding:0 1rem}.lanz img{width:100%;border-radius:1rem;display:block;box-shadow:0 4px 14px rgba(0,0,0,.15)}.lanz p{font-weight:700;margin:.6rem 0 0;font-size:1.1rem}.lanz a.lanz-enlace{display:block;color:inherit;text-decoration:none}</style></head>
+<style>.lanz{max-width:34rem;margin:1rem auto;text-align:center;padding:0 1rem}.lanz img{width:100%;border-radius:1rem;display:block;box-shadow:0 4px 14px rgba(0,0,0,.15)}.lanz p{font-weight:700;margin:.6rem 0 0;font-size:1.1rem}.lanz a.lanz-enlace{display:block;color:inherit;text-decoration:none}</style><style>.producto.especial{position:relative;border-color:#e0a800!important;box-shadow:0 0 0 3px #ffd54a,0 6px 18px rgba(0,0,0,.18)}.cinta-especial{display:block;margin:-.2rem -.2rem .6rem;padding:.45rem .6rem;background:#ffd54a;color:#3b2f00;font-weight:800;font-size:.9rem;line-height:1.2;text-align:center;border-radius:.6rem;letter-spacing:.01em}</style></head>
 <body>
 <a class="saltar" href="#productos">Saltar al formulario</a>
 
@@ -109,23 +109,21 @@
       <div class="pedir pausado"><p class="pedir-titulo">Reservar camisetas · 10 €</p><div class="tallas" data-producto="Camiseta">
           <p class="grupo-talla">Adulto</p>
           <label>S <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="adulto S"></label>
-          <label class="agotada">M <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="adulto M"><span class="nota-agotada">Fuera de stock temporalmente</span></label>
+          <label class="agotada">M <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="adulto M"></label>
           <label>L <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="adulto L"></label>
           <label>XL <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="adulto XL"></label>
-          <label class="agotada">XXL <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="adulto XXL"><span class="nota-agotada">Fuera de stock temporalmente</span></label>
+          <label class="agotada">XXL <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="adulto XXL"></label>
         </div>
-        <p class="aviso-stock"><strong>Fuera de stock temporalmente.</strong> Puedes reservar estas tallas; se servirán con próximos pedidos. No están disponibles para recogida inmediata.</p>
         <p style="margin:.5rem 0"><a class="boton boton-sec" href="guia-tallas-camisetas.jpg" target="_blank" rel="noopener">Guía de tallas</a></p>
         <div class="tallas" data-producto="Camiseta">
           <p class="grupo-talla">Infantil</p>
-          <label class="agotada">2 años <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="infantil 2 años"><span class="nota-agotada">Fuera de stock temporalmente</span></label>
+          <label class="agotada">2 años <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="infantil 2 años"></label>
           <label>4 años <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="infantil 4 años"></label>
           <label>6 años <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="infantil 6 años"></label>
-          <label class="agotada">8 años <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="infantil 8 años"><span class="nota-agotada">Fuera de stock temporalmente</span></label>
+          <label class="agotada">8 años <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="infantil 8 años"></label>
           <label>10 años <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="infantil 10 años"></label>
           <label>12 años <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="infantil 12 años"></label>
         </div>
-        <p class="aviso-stock"><strong>Fuera de stock temporalmente.</strong> Puedes reservar estas tallas; se servirán con próximos pedidos. No están disponibles para recogida inmediata.</p>
         <p class="aviso-stock">Las camisetas infantiles tallan pequeño. Revisa la Guía de tallas antes de reservar.</p>
         <p style="margin:.5rem 0"><a class="boton boton-sec" href="guia-tallas-camisetas-infantil.jpg" target="_blank" rel="noopener">Guía de tallas</a></p></div>
       </article>
@@ -135,13 +133,12 @@
         <h3>Sudaderas</h3>
         <p>Sudaderas de apoyo a la escuela pública.</p>
       <div class="pedir pausado"><p class="pedir-titulo">Reservar sudaderas · 20 €</p><div class="tallas" data-producto="Sudadera">
-          <label class="agotada">S <input type="number" min="0" max="99" value="0" data-precio="20" data-detalle="talla S"><span class="nota-agotada">Fuera de stock temporalmente</span></label>
-          <label class="agotada">M <input type="number" min="0" max="99" value="0" data-precio="20" data-detalle="talla M"><span class="nota-agotada">Fuera de stock temporalmente</span></label>
-          <label class="agotada">L <input type="number" min="0" max="99" value="0" data-precio="20" data-detalle="talla L"><span class="nota-agotada">Fuera de stock temporalmente</span></label>
-          <label class="agotada">XL <input type="number" min="0" max="99" value="0" data-precio="20" data-detalle="talla XL"><span class="nota-agotada">Fuera de stock temporalmente</span></label>
-          <label class="agotada">XXL <input type="number" min="0" max="99" value="0" data-precio="20" data-detalle="talla XXL"><span class="nota-agotada">Fuera de stock temporalmente</span></label>
+          <label class="agotada">S <input type="number" min="0" max="99" value="0" data-precio="20" data-detalle="talla S"></label>
+          <label class="agotada">M <input type="number" min="0" max="99" value="0" data-precio="20" data-detalle="talla M"></label>
+          <label class="agotada">L <input type="number" min="0" max="99" value="0" data-precio="20" data-detalle="talla L"></label>
+          <label class="agotada">XL <input type="number" min="0" max="99" value="0" data-precio="20" data-detalle="talla XL"></label>
+          <label class="agotada">XXL <input type="number" min="0" max="99" value="0" data-precio="20" data-detalle="talla XXL"></label>
         </div>
-        <p class="aviso-stock"><strong>Fuera de stock temporalmente.</strong> Puedes reservar estas tallas; se servirán con próximos pedidos. No están disponibles para recogida inmediata.</p>
         <p style="margin:.5rem 0"><a class="boton boton-sec" href="guia-tallas-sudaderas.jpg" target="_blank" rel="noopener">Guía de tallas</a></p></div>
       </article>
       <article class="producto sticker giro">
@@ -153,6 +150,34 @@
           <label>Modelo escuela pública <input type="number" min="0" max="99" value="0" data-precio="2" data-detalle="Modelo escuela pública"></label>
           <label>Modelo Tomás Bretón <input type="number" min="0" max="99" value="0" data-precio="2" data-detalle="Modelo Tomás Bretón"></label>
         </div></div>
+      </article>
+      <article class="producto sticker especial">
+        <p class="cinta-especial">Diseño especial de The Funny Drawings</p>
+        <img src="assets/productos/1-camiseta-funny-drawings.jpg" alt="Camiseta diseño especial con el diseño Madrid con la educación pública · Tomás Bretón, de The Funny Drawings">
+        <p class="precio">10 €</p>
+        <h3>Camiseta diseño especial</h3>
+      <div class="pedir pausado"><p class="pedir-titulo">Reservar camiseta diseño especial · 10 €</p><div class="tallas" data-producto="Camiseta diseño especial">
+          <label>S <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="adulto S"></label>
+          <label>M <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="adulto M"></label>
+          <label>L <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="adulto L"></label>
+          <label>XL <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="adulto XL"></label>
+          <label>XXL <input type="number" min="0" max="99" value="0" data-precio="10" data-detalle="adulto XXL"></label>
+        </div>
+        <p style="margin:.5rem 0"><a class="boton boton-sec" href="guia-tallas-camisetas.jpg" target="_blank" rel="noopener">Guía de tallas</a></p></div>
+      </article>
+      <article class="producto sticker especial">
+        <p class="cinta-especial">Diseño especial de The Funny Drawings</p>
+        <img src="assets/productos/2-sudadera-funny-drawings.jpg" alt="Sudadera diseño especial con el diseño Madrid con la educación pública · Tomás Bretón, de The Funny Drawings">
+        <p class="precio">20 €</p>
+        <h3>Sudadera diseño especial</h3>
+      <div class="pedir pausado"><p class="pedir-titulo">Reservar sudadera diseño especial · 20 €</p><div class="tallas" data-producto="Sudadera diseño especial">
+          <label>S <input type="number" min="0" max="99" value="0" data-precio="20" data-detalle="talla S"></label>
+          <label>M <input type="number" min="0" max="99" value="0" data-precio="20" data-detalle="talla M"></label>
+          <label>L <input type="number" min="0" max="99" value="0" data-precio="20" data-detalle="talla L"></label>
+          <label>XL <input type="number" min="0" max="99" value="0" data-precio="20" data-detalle="talla XL"></label>
+          <label>XXL <input type="number" min="0" max="99" value="0" data-precio="20" data-detalle="talla XXL"></label>
+        </div>
+        <p style="margin:.5rem 0"><a class="boton boton-sec" href="guia-tallas-sudaderas.jpg" target="_blank" rel="noopener">Guía de tallas</a></p></div>
       </article>
       <article class="producto sticker giro">
         <img src="assets/productos/1-botellas.jpg" alt="Dos botellas reutilizables blancas"><p class="precio">5 €</p>
