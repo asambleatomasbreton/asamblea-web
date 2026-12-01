@@ -40,7 +40,7 @@ try { if (cfg.pedidosEndpoint) { fetch(cfg.pedidosEndpoint + '?v=1' + (/[?&]o=qr
   var detalleEl = document.getElementById('resumen-detalle');
   var donativoEl = document.getElementById('quiero-donar');
 
-  var PAUSADOS = ['Sudadera'];
+  var PAUSADOS = ['Camiseta', 'Sudadera'];
   function lineas() {
     var out = [];
     document.querySelectorAll('.tallas[data-producto]').forEach(function (grupo) {
